@@ -38,8 +38,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.5,
-          "width": 1.5
+          "height": 0.64,
+          "width": 0.54
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,39 +60,47 @@
       ],
       "drc_exclusions": [
         [
-          "diff_pair_gap_out_of_range|151974554|107548227|6dc5a7cf-c0ee-4a4a-aa0b-70917d94ddc1|585adbe0-7230-4873-98d1-5eefb6840062",
+          "clearance|153176177|124817559|f059c7dd-36a6-4812-bafe-699fd2e84d03|daf75e7c-29fd-457f-8de2-b7d1ca0dc516",
           ""
         ],
         [
-          "diff_pair_gap_out_of_range|157032429|118927781|579acde4-9013-4632-97b2-ccd5e2d4c815|d8da37c4-c709-4162-ad39-a61409ed365b",
+          "clearance|153401021|127568164|69c2a146-5365-452f-8455-82f054f8fc82|422c343e-5f2b-464f-9ba3-93344ca28962",
           ""
         ],
         [
-          "diff_pair_gap_out_of_range|170850495|120821739|c5e8e10f-1a34-45e2-bf50-07744e8f66d1|55cf75d5-a27e-46cf-a4ce-4e42fae80905",
+          "clearance|153490800|126439529|daf75e7c-29fd-457f-8de2-b7d1ca0dc516|422c343e-5f2b-464f-9ba3-93344ca28962",
           ""
         ],
         [
-          "diff_pair_gap_out_of_range|171564967|121881800|59b87eac-e95e-49ec-a3c4-fc8140d0c2d5|f9b0512a-2b81-4290-98b8-83076c330abb",
+          "clearance|161633071|136517975|4e0aeba9-9348-4db0-9572-686c5a052338|422c343e-5f2b-464f-9ba3-93344ca28962",
           ""
         ],
         [
-          "hole_clearance|148911091|103541266|27cdee3c-dbd7-4820-852b-9539d7f31a88|6d83f79f-5e41-42b6-8e07-13ec9d8aa50c",
+          "clearance|165309896|140246721|8db76d1a-82e2-49ae-a63a-63afe7cb0d1f|422c343e-5f2b-464f-9ba3-93344ca28962",
           ""
         ],
         [
-          "hole_clearance|154837741|100112422|fb414936-345c-48f0-b2cf-543007bff374|1578fb36-5bd1-4fe7-a98e-71ffefc6569d",
+          "clearance|175648126|128933126|61087180-e1d3-4bd1-bd6a-e070d644c3d2|0a23d669-0a3b-490f-9c07-4811c42b10fc",
           ""
         ],
         [
-          "starved_thermal|157136936|132639020|422c343e-5f2b-464f-9ba3-93344ca28962|e7427466-6392-45d2-95a4-8ace6b1faa9c|B.Cu",
+          "clearance|175648126|128933126|61087180-e1d3-4bd1-bd6a-e070d644c3d2|ac28a152-6622-4382-9a68-10dad51bde2a",
           ""
         ],
         [
-          "starved_thermal|166637265|110806254|422c343e-5f2b-464f-9ba3-93344ca28962|62020499-b525-4b4c-a141-4f5e5ead3ced|B.Cu",
+          "clearance|176471760|136977159|ef8a6b85-e4e2-4d56-8b7b-5cd20fefc4eb|422c343e-5f2b-464f-9ba3-93344ca28962",
           ""
         ],
         [
-          "starved_thermal|167698810|114102255|38e760a9-ff63-4422-a7b9-83102abb28cd|3ee18671-e9fc-4c40-a13a-3e78bae6036e|B.Cu",
+          "hole_clearance|154360411|114872252|27cdee3c-dbd7-4820-852b-9539d7f31a88|6d83f79f-5e41-42b6-8e07-13ec9d8aa50c",
+          ""
+        ],
+        [
+          "hole_clearance|160287056|111443435|fb414936-345c-48f0-b2cf-543007bff374|1578fb36-5bd1-4fe7-a98e-71ffefc6569d",
+          ""
+        ],
+        [
+          "starved_thermal|165031180|116349435|422c343e-5f2b-464f-9ba3-93344ca28962|555b7ba3-2b9b-4ac0-b354-96464b8a05c1|B.Cu",
           ""
         ]
       ],
@@ -101,7 +109,7 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "warning",
+        "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "warning",
         "copper_sliver": "warning",
@@ -116,8 +124,8 @@
         "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "warning",
-        "hole_to_hole": "warning",
+        "hole_clearance": "error",
+        "hole_to_hole": "ignore",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -125,7 +133,7 @@
         "items_not_allowed": "error",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
-        "lib_footprint_mismatch": "warning",
+        "lib_footprint_mismatch": "ignore",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
@@ -149,7 +157,7 @@
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
-        "track_dangling": "warning",
+        "track_dangling": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
@@ -266,20 +274,12 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.3,
-          "drill": 0.2
-        },
-        {
-          "diameter": 0.325,
-          "drill": 0.2
-        },
-        {
           "diameter": 0.4,
-          "drill": 0.2
+          "drill": 0.3
         },
         {
           "diameter": 0.5,
-          "drill": 0.25
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
